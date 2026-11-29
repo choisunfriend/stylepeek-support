@@ -42,10 +42,19 @@
 <table>
   <tr><th>기능</th><th>받아 오는 곳</th><th>보내는 정보</th></tr>
   <tr><td>옷 입어 보기(의상 목록·3D 옷)</td><td>회사가 운영하는 의상 서버(Cloudflare Workers)</td><td>앱 언어, 선택한 성별(옷 맞춤용) · 사진 없음</td></tr>
-  <tr><td>미용실 지도</td><td>OpenStreetMap 지도 타일 서버</td><td>보고 있는 지도 위치(검색한 주소·동네) · 기기 위치는 쓰지 않음</td></tr>
+  <tr><td>미용실 지도</td><td>OpenStreetMap 지도 타일 서버</td><td>보고 있는 지도 범위(현재 위치 주변 또는 검색한 주소·동네)</td></tr>
   <tr><td>글꼴·화면 구성 요소</td><td>앱에 포함(외부 전송 없음)</td><td>없음</td></tr>
 </table>
-<p>앱은 광고·분석(트래킹) 도구를 쓰지 않으며, 기기의 위치 정보를 수집하지 않습니다.</p>
+<p>앱은 광고·분석(트래킹) 도구를 쓰지 않습니다.</p>
+
+<h3>3-1. 위치 정보</h3>
+<ul>
+  <li><b>쓰는 곳:</b> 미용실 지도에서 [내 위치]를 눌렀을 때, 지도를 지금 있는 곳으로 옮겨 가까운 미용실을 보여 주는 데에만 씁니다.</li>
+  <li><b>동의:</b> 처음 쓸 때 앱 안에서 위치 정보 이용 동의를 받고, 이어서 기기(iOS)의 위치 권한을 묻습니다. 동의하지 않아도 주소·동네 검색으로 지도를 그대로 쓸 수 있습니다.</li>
+  <li><b>항목:</b> 기기의 현재 위치(위도·경도). 앱을 쓰는 동안에만 받고, 백그라운드에서는 받지 않습니다.</li>
+  <li><b>보관:</b> 현재 위치는 회사 서버에 저장하지 않으며, 지도를 보여 준 뒤 바로 버립니다. 다만 지도를 그리기 위해 그 주변의 지도 범위가 OpenStreetMap 지도 타일 서버에 요청됩니다.</li>
+  <li><b>철회:</b> 기기의 [설정 &gt; Today's Stylepeek &gt; 위치]에서 언제든 끌 수 있습니다.</li>
+</ul>
 
 <h2>4. 개인정보의 제3자 제공·위탁</h2>
 <p><b>제3자 제공</b> — 이용자가 동의한 경우에만, 예약한 미용실에 예약 정보(이름, 휴대전화번호, 예약 일시, 선택한 스타일, 요청사항)를 예약 확인·시술 준비·변경 연락 목적으로 제공합니다. 그 밖에는 법령에 따른 경우를 제외하고 제공하지 않으며, 개인정보를 판매하지 않습니다.</p>
@@ -105,10 +114,19 @@
 <table>
   <tr><th>Feature</th><th>Server</th><th>What is sent</th></tr>
   <tr><td>Try on clothes (catalog, 3D garments)</td><td>Our garment server (Cloudflare Workers)</td><td>App language, selected body type (for fitting) · no photos</td></tr>
-  <tr><td>Salon map</td><td>OpenStreetMap tile servers</td><td>The map area you are viewing (address/area you searched) · device location is not used</td></tr>
+  <tr><td>Salon map</td><td>OpenStreetMap tile servers</td><td>The map area you are viewing (around your current location, or the address/area you searched)</td></tr>
   <tr><td>Fonts and UI components</td><td>Bundled in the app</td><td>Nothing</td></tr>
 </table>
-<p>The app uses no advertising or analytics/tracking tools and does not collect device location.</p>
+<p>The app uses no advertising or analytics/tracking tools.</p>
+
+<h3>3-1. Location</h3>
+<ul>
+  <li><b>Use:</b> Only when you tap [My location] on the salon map, to move the map to where you are and show nearby salons.</li>
+  <li><b>Consent:</b> The first time, the app asks for your consent and then iOS asks for location permission. If you decline, you can still use the map by searching an address or area.</li>
+  <li><b>Data:</b> Your device's current location (latitude/longitude), only while you use the app, never in the background.</li>
+  <li><b>Storage:</b> Your location is not stored on our servers and is discarded after the map is shown. To draw the map, the surrounding map area is requested from OpenStreetMap tile servers.</li>
+  <li><b>Withdraw:</b> Turn it off anytime in iOS [Settings &gt; Today's Stylepeek &gt; Location].</li>
+</ul>
 
 <h2>4. Sharing and processors</h2>
 <p><b>Sharing</b> — Only with your consent, we share your booking details (name, phone, date/time, style, notes) with the salon you book, so it can confirm, prepare and contact you. We do not otherwise share your data except as required by law, and we never sell it.</p>
