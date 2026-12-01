@@ -83,6 +83,13 @@
       header h1 { font-size: 27px; }
       section { padding: 21px; }
     }
+
+    /* (2026-12-01) 파트너(미용실·옷가게) 안내 */
+    .partner-links { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+    .partner-links a { display:inline-block; padding:10px 18px; border-radius:8px; border:1px solid #171923; color:#171923; font-weight:bold; }
+    .partner-links a.primary { background:#171923; color:#fff; }
+    .partner-links a:hover { text-decoration:none; opacity:.85; }
+    .soon { color:#777; font-size:14px; }
   </style>
 </head>
 
@@ -191,6 +198,19 @@
     </ul>
   </section>
 
+  <section id="partners">
+    <h2>For Salons &amp; Shops</h2>
+    <p>
+      Salons can show their signature hairstyles and take bookings, and clothing shops can list their items,
+      so customers can try them on in 3D. We welcome partners from all countries.
+    </p>
+    <div class="partner-links">
+      <a class="primary" href="https://tryon-marketplace-web.choisunfriend.workers.dev/seller/apply">Apply as a partner</a>
+      <a href="https://tryon-marketplace-web.choisunfriend.workers.dev/admin-login">Partner login</a>
+    </div>
+    <p class="soon">After you apply, you can sign in once your application is approved. The partner app (Android) is coming soon.</p>
+  </section>
+
   <section>
     <h2>Contact Us</h2>
     <p>
@@ -291,6 +311,19 @@
       <li>문제에 대한 설명</li>
       <li>가능하다면 화면 캡처</li>
     </ul>
+  </section>
+
+  <section id="partners-ko">
+    <h2>미용실·옷가게 입점 안내</h2>
+    <p>
+      미용실은 대표(시그니처) 헤어스타일을 올리고 예약을 받을 수 있고, 옷가게는 상품을 올릴 수 있습니다.
+      손님은 내 3D 두상에 직접 입혀 보고 찾아옵니다. 전 세계 어디서나 입점 신청을 받습니다.
+    </p>
+    <div class="partner-links">
+      <a class="primary" href="https://tryon-marketplace-web.choisunfriend.workers.dev/seller/apply?lang=ko">입점 신청</a>
+      <a href="https://tryon-marketplace-web.choisunfriend.workers.dev/admin-login?lang=ko">판매자 로그인</a>
+    </div>
+    <p class="soon">신청 후 승인되면 로그인할 수 있습니다. 판매자용 앱(안드로이드)은 곧 제공됩니다.</p>
   </section>
 
   <section>
