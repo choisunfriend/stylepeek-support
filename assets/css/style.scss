@@ -1,0 +1,23 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* 접었다 펴는 항목 */
+details {
+  border: 1px solid #e1e4e8;
+  border-radius: 8px;
+  padding: 0 16px;
+  margin: 0 0 10px;
+  background: #fff;
+}
+details > summary {
+  cursor: pointer;
+  padding: 14px 0;
+  font-size: 17px;
+  list-style-position: outside;
+  margin-left: 18px;
+}
+details[open] > summary { border-bottom: 1px solid #eaecef; margin-bottom: 12px; }
+details[open] { padding-bottom: 6px; }
+table { display: table; width: 100%; }
