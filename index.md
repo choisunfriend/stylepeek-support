@@ -24,10 +24,7 @@ Thank you for using **Today's Stylepeek**.
 | **Today's Stylepeek** (customers) | App Store | APK *(coming soon)* |
 | **Stylepeek Partner** (salons & shops) | App Store *(in review)* | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
 
-</details>
-
-<details id="apk" markdown="1">
-<summary><strong>About the Android APK</strong></summary>
+#### About the Android APK
 
 The Android apps are not on Google Play yet, so you install the APK file directly.
 
@@ -35,10 +32,7 @@ Your phone may warn that the file is **untrusted** or **could be harmful**. This
 
 Once enough testers have joined, we will **release the apps on Google Play**. After that, you can install and update them from the Play Store.
 
-</details>
-
-<details id="install" markdown="1">
-<summary><strong>How to install the APK</strong></summary>
+#### How to install the APK
 
 1. Open this page in **Chrome** on your Android phone and tap **Download APK**.
 2. If you see *"This type of file can harm your device"*, tap **Download anyway**.
@@ -46,6 +40,17 @@ Once enough testers have joined, we will **release the apps on Google Play**. Af
 4. Tap **Install**. If Play Protect shows a warning, tap **More details → Install anyway**.
 
 To update, download the latest APK from this page and install it over the old one.
+
+</details>
+
+<details id="partners" markdown="1">
+<summary><strong>For salons & shops</strong></summary>
+
+Salons can show their signature hairstyles and take bookings. Clothing shops can list their items so customers can try them on in 3D. We welcome partners from all countries.
+
+- **[Apply as a partner](https://tryon-marketplace-web.choisunfriend.workers.dev/seller/apply)**
+- **[Partner login](https://tryon-marketplace-web.choisunfriend.workers.dev/admin-login)** — available once your application is approved.
+- **Partner app**: manage bookings and get alerts on your phone. See *Download the apps* above.
 
 </details>
 
@@ -101,17 +106,6 @@ Only if you agree. On the map, tap **My location** to see salons and shops near 
 
 </details>
 
-<details id="partners" markdown="1">
-<summary><strong>For salons & shops</strong></summary>
-
-Salons can show their signature hairstyles and take bookings. Clothing shops can list their items so customers can try them on in 3D. We welcome partners from all countries.
-
-- **[Apply as a partner](https://tryon-marketplace-web.choisunfriend.workers.dev/seller/apply)**
-- **[Partner login](https://tryon-marketplace-web.choisunfriend.workers.dev/admin-login)** — available once your application is approved.
-- **Partner app**: manage bookings and get alerts on your phone. See *Download the apps*.
-
-</details>
-
 <details id="support" markdown="1">
 <summary><strong>Technical support</strong></summary>
 
@@ -133,4 +127,4 @@ Email: [choisunfriend@gmail.com](mailto:choisunfriend@gmail.com)
 
 ---
 
-© 2026 YL Company · [Privacy Policy](privacy.html)
+© 2026 YL Company · [Privacy Policy](https://choisunfriend.github.io/stylepeek-support/privacy.html)

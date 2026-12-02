@@ -24,10 +24,7 @@ lang: ko
 | **Today's Stylepeek** (손님용) | App Store | APK *(준비 중)* |
 | **Stylepeek Partner** (미용실·옷가게용) | App Store *(심사 중)* | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
 
-</details>
-
-<details id="apk" markdown="1">
-<summary><strong>안드로이드 APK 안내</strong></summary>
+#### 안드로이드 APK 안내
 
 안드로이드 앱은 아직 Play 스토어에 출시되지 않아, APK 파일을 직접 받아 설치합니다.
 
@@ -35,10 +32,7 @@ lang: ko
 
 테스터가 충분히 모이면 **Play 스토어에 정식 출시**할 예정입니다. 출시 후에는 Play 스토어에서 설치하고 업데이트할 수 있습니다.
 
-</details>
-
-<details id="install" markdown="1">
-<summary><strong>APK 설치 방법</strong></summary>
+#### APK 설치 방법
 
 1. 안드로이드 폰의 **Chrome**에서 이 페이지를 열고 **APK 다운로드**를 누릅니다.
 2. *"유해할 수 있는 파일"* 경고가 나오면 **무시하고 다운로드**를 누릅니다.
@@ -46,6 +40,17 @@ lang: ko
 4. **설치**를 누릅니다. Play 프로텍트 경고가 나오면 **세부정보 더보기 → 무시하고 설치**를 누릅니다.
 
 새 버전은 이 페이지에서 다시 받아 덮어 설치하면 됩니다.
+
+</details>
+
+<details id="partners" markdown="1">
+<summary><strong>미용실·옷가게 입점 안내</strong></summary>
+
+미용실은 대표(시그니처) 헤어스타일을 올리고 예약을 받을 수 있고, 옷가게는 상품을 올려 손님이 3D로 입어 보게 할 수 있습니다. 전 세계 어디서나 입점 신청을 받습니다.
+
+- **[입점 신청](https://tryon-marketplace-web.choisunfriend.workers.dev/seller/apply?lang=ko)**
+- **[판매자 로그인](https://tryon-marketplace-web.choisunfriend.workers.dev/admin-login?lang=ko)** — 신청이 승인되면 로그인할 수 있습니다.
+- **판매자용 앱**: 예약 관리와 알림을 휴대폰에서 받습니다. 위 *앱 받기* 항목을 보세요.
 
 </details>
 
@@ -101,17 +106,6 @@ lang: ko
 
 </details>
 
-<details id="partners" markdown="1">
-<summary><strong>미용실·옷가게 입점 안내</strong></summary>
-
-미용실은 대표(시그니처) 헤어스타일을 올리고 예약을 받을 수 있고, 옷가게는 상품을 올려 손님이 3D로 입어 보게 할 수 있습니다. 전 세계 어디서나 입점 신청을 받습니다.
-
-- **[입점 신청](https://tryon-marketplace-web.choisunfriend.workers.dev/seller/apply?lang=ko)**
-- **[판매자 로그인](https://tryon-marketplace-web.choisunfriend.workers.dev/admin-login?lang=ko)** — 신청이 승인되면 로그인할 수 있습니다.
-- **판매자용 앱**: 예약 관리와 알림을 휴대폰에서 받습니다. *앱 받기* 항목을 보세요.
-
-</details>
-
 <details id="support" markdown="1">
 <summary><strong>기술 지원</strong></summary>
 
@@ -133,4 +127,4 @@ lang: ko
 
 ---
 
-© 2026 YL Company · [개인정보처리방침](privacy.html)
+© 2026 YL Company · [개인정보처리방침](https://choisunfriend.github.io/stylepeek-support/privacy.html)
