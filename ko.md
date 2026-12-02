@@ -21,7 +21,7 @@ lang: ko
 
 | | 아이폰 | 안드로이드 |
 |---|---|---|
-| **Today's Stylepeek** (손님용) | App Store | APK *(준비 중)* |
+| **Today's Stylepeek** (손님용) | App Store | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek.apk) |
 | **Stylepeek Partner** (미용실·옷가게용) | App Store *(심사 중)* | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
 
 #### 안드로이드 APK 안내

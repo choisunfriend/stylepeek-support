@@ -21,7 +21,7 @@ Thank you for using **Today's Stylepeek**.
 
 | | iPhone | Android |
 |---|---|---|
-| **Today's Stylepeek** (customers) | App Store | APK *(coming soon)* |
+| **Today's Stylepeek** (customers) | App Store | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek.apk) |
 | **Stylepeek Partner** (salons & shops) | App Store *(in review)* | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
 
 #### About the Android APK
