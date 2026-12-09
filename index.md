@@ -21,9 +21,11 @@ Thank you for using **Today's Stylepeek**.
 
 | | iPhone | Android |
 |---|---|---|
-| **Today's Stylepeek** (customers) | App Store | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek.apk) |
-| **Stylepeek 2** (customers · test build) | — | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
-| **Stylepeek Partner** (salons & shops) | App Store *(in review)* | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
+| **Today's Stylepeek** (customers) | App Store *(coming soon)* | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek.apk) |
+| **Stylepeek 2** (customers · test build — invited testers only) | — | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
+| **Stylepeek Partner** (salons & shops) | App Store *(coming soon)* | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
+
+**Latest Android build: v1.2.1 · 8 December 2026** — these links always give the newest file.
 
 #### About the Android APK
 
@@ -41,6 +43,19 @@ Once enough testers have joined, we will **release the apps on Google Play**. Af
 4. Tap **Install**. If Play Protect shows a warning, tap **More details → Install anyway**.
 
 To update, download the latest APK from this page and install it over the old one.
+
+</details>
+
+<details markdown="1">
+<summary><strong>"The package appears to be invalid" when installing</strong></summary>
+
+This happens when an app with the same name is already installed, or when the download did not finish.
+
+1. On your home screen, long-press the existing **Stylepeek** app and **uninstall** it.
+2. **Download the APK again** from this page and check that it finished downloading.
+3. Install it again.
+
+If it still fails, email us at [choisunfriend@gmail.com](mailto:choisunfriend@gmail.com) with your phone model.
 
 </details>
 
@@ -116,6 +131,8 @@ When you report a problem, please include:
 - Your operating system version
 - What happened, and what you expected
 - Screenshots, if you have them
+
+We usually reply **within two business days**.
 
 </details>
 

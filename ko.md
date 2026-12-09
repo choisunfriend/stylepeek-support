@@ -21,9 +21,11 @@ lang: ko
 
 | | 아이폰 | 안드로이드 |
 |---|---|---|
-| **Today's Stylepeek** (손님용) | App Store | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek.apk) |
-| **Stylepeek 2** (손님용 · 테스트판) | — | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
-| **Stylepeek Partner** (미용실·옷가게용) | App Store *(심사 중)* | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
+| **Today's Stylepeek** (손님용) | App Store *(출시 준비 중)* | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek.apk) |
+| **Stylepeek 2** (손님용 · 테스트판, 안내받은 분만) | — | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
+| **Stylepeek Partner** (미용실·옷가게용) | App Store *(출시 준비 중)* | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
+
+**최신 안드로이드 빌드: v1.2.1 · 2026년 12월 8일** — 아래 링크는 항상 가장 최근 파일을 받습니다.
 
 #### 안드로이드 APK 안내
 
@@ -41,6 +43,19 @@ lang: ko
 4. **설치**를 누릅니다. Play 프로텍트 경고가 나오면 **세부정보 더보기 → 무시하고 설치**를 누릅니다.
 
 새 버전은 이 페이지에서 다시 받아 덮어 설치하면 됩니다.
+
+</details>
+
+<details markdown="1">
+<summary><strong>"패키지가 잘못되었습니다" 하며 설치가 안 될 때</strong></summary>
+
+이미 같은 이름의 앱이 설치돼 있거나, 이전에 받은 파일이 일부만 내려받아졌을 때 나옵니다.
+
+1. 홈 화면에서 기존 **Stylepeek** 앱을 찾아 길게 눌러 **삭제**합니다.
+2. 이 페이지에서 APK를 **다시 받습니다** (파일이 끝까지 받아졌는지 확인).
+3. 다시 설치합니다.
+
+그래도 안 되면 휴대폰 기종과 함께 [choisunfriend@gmail.com](mailto:choisunfriend@gmail.com)으로 알려 주세요.
 
 </details>
 
@@ -116,6 +131,8 @@ lang: ko
 - 운영체제 버전
 - 어떤 문제가 생겼는지, 원래 어떻게 되어야 했는지
 - 가능하다면 화면 캡처
+
+보통 **영업일 기준 2일 안에** 답장드립니다.
 
 </details>
 
