@@ -123,7 +123,8 @@ lang: ko
 </details>
 
 <details id="support" markdown="1">
-<summary><strong>기술 지원</strong></summary>
+<summary><strong>기술 지원 / (MCP/API 링크)(https://choisunfriend.github.io/stylepeek-support/mcp.html)
+</strong></summary>
 
 문제가 생기면 다음 정보를 함께 보내 주세요.
 
@@ -145,4 +146,4 @@ lang: ko
 
 ---
 
-© 2026 YL Company · [개인정보처리방침](https://choisunfriend.github.io/stylepeek-support/privacy.html)·[MCP/REST API](https://choisunfriend.github.io/stylepeek-support/mcp.html)
+© 2026 YL Company · [개인정보처리방침](https://choisunfriend.github.io/stylepeek-support/privacy.html) · [MCP/REST API](https://choisunfriend.github.io/stylepeek-support/mcp.html)
