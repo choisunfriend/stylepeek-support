@@ -123,7 +123,7 @@ lang: ko
 </details>
 
 <details id="support" markdown="1">
-<summary><strong>기술 지원 / <a href="https://choisunfriend.github.io/stylepeek-support/mcp.html">MCP/API</a></summary>
+<summary><strong>기술 지원</strong> / <a href="https://choisunfriend.github.io/stylepeek-support/mcp.html">MCP/API</a></summary>
 
 문제가 생기면 다음 정보를 함께 보내 주세요.
 
