@@ -123,7 +123,7 @@ Only if you agree. On the map, tap **My location** to see salons and shops near 
 </details>
 
 <details id="support" markdown="1">
-<summary><strong>Technical support / <a href="https://choisunfriend.github.io/stylepeek-support/mcp.html">MCP/API</a></summary>
+<summary><strong>Technical support</strong> / <a href="https://choisunfriend.github.io/stylepeek-support/mcp.html">MCP/API</a></summary>
 
 When you report a problem, please include:
 
