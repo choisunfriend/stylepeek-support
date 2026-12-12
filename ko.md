@@ -23,7 +23,7 @@ lang: ko
 |---|---|---|
 | **Today's Stylepeek** (손님용) | App Store *(출시 준비 중)* | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek.apk) |
 | **Stylepeek 2** (손님용 · 테스트판, 안내받은 분만) | — | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
-| **Stylepeek Partner** (미용실·옷가게용) | App Store *(출시 준비 중)* | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
+| **Stylepeek Partner** (미용실·옷가게용) | [App Store](https://apps.apple.com/kr/app/todays-stylepeek-for-partner/id6842325907) | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
 
 **최신 안드로이드 빌드: v1.2.1 · 2026년 12월 8일** — 아래 링크는 항상 가장 최근 파일을 받습니다.
 
