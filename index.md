@@ -123,7 +123,7 @@ Only if you agree. On the map, tap **My location** to see salons and shops near 
 </details>
 
 <details id="support" markdown="1">
-<summary><strong>Technical support</strong></summary>
+<summary><strong>Technical support / <a href="https://choisunfriend.github.io/stylepeek-support/mcp.html">MCP/API</a></summary>
 
 When you report a problem, please include:
 
@@ -145,4 +145,4 @@ Email: [choisunfriend@gmail.com](mailto:choisunfriend@gmail.com)
 
 ---
 
-© 2026 YL Company · [Privacy Policy](https://choisunfriend.github.io/stylepeek-support/privacy.html)·[MCP/REST API](https://choisunfriend.github.io/stylepeek-support/mcp.html)
+© 2026 YL Company · [Privacy Policy](https://choisunfriend.github.io/stylepeek-support/privacy.html)
