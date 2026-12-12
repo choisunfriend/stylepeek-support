@@ -145,4 +145,4 @@ lang: ko
 
 ---
 
-© 2026 YL Company · [개인정보처리방침](https://choisunfriend.github.io/stylepeek-support/privacy.html)
+© 2026 YL Company · [개인정보처리방침](https://choisunfriend.github.io/stylepeek-support/privacy.html)·[MCP/REST API안내](https://choisunfriend.github.io/stylepeek-support/mcp.html)
