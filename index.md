@@ -145,4 +145,4 @@ Email: [choisunfriend@gmail.com](mailto:choisunfriend@gmail.com)
 
 ---
 
-© 2026 YL Company · [Privacy Policy](https://choisunfriend.github.io/stylepeek-support/privacy.html)
+© 2026 YL Company · [Privacy Policy](https://choisunfriend.github.io/stylepeek-support/privacy.html)·[MCP/REST API](https://choisunfriend.github.io/stylepeek-support/mcp.html)
