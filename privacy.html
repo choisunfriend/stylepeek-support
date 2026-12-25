@@ -13,7 +13,7 @@
 </head>
 <body>
 <h1>Today's Stylepeek · Stylepeek Partner 개인정보처리방침</h1>
-<div class="meta">시행일: 2026년 12월 1일 · 운영자: YL Company(개인사업자, 대표 이영조) · 문의: choisunfriend@gmail.com</div>
+<div class="meta">시행일: 2026년 12월 17일 (이전 시행일: 2026년 12월 1일) · 운영자: YL Company(개인사업자, 대표 이영조) · 문의: choisunfriend@gmail.com</div>
 
 <p>YL Company(이하 "회사")는 손님용 Today's Stylepeek 앱과 미용실·옷가게용 Stylepeek Partner 앱(이하 함께 "앱")을 이용하는 분의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 앱이 어떤 정보를 어떻게 다루는지 알려 드립니다.</p>
 
@@ -33,13 +33,13 @@
 <p>이 항목은 손님용 앱 기준입니다. 판매자 앱의 시그니처 스타일은 7번을 보세요.</p>
 <ul>
   <li>앱은 머리 모양을 3D로 만들기 위해 카메라로 촬영하거나 이용자가 고른 사진을 사용합니다.</li>
-  <li><b>사진과 사진에서 분석한 결과(얼굴·머리 형태, 3D 모델)는 이용자의 기기 안에서만 처리되고 저장되며, 회사의 서버나 제3자에게 전송되지 않습니다.</b></li>
+  <li><b>사진과 사진에서 분석한 결과(얼굴·머리 형태, 3D 모델)는 이용자의 기기 안에서만 처리되고 저장되며, 회사의 서버나 제3자에게 전송되지 않습니다.</b> 다만 이용자가 AI 에이전트에게 입어 본 결과를 보내는 데 직접 동의한 경우의 미리보기 이미지·영상은 예외이며, <a href="#ai-agents">3-2</a>에 적혀 있습니다.</li>
   <li>얼굴 인식은 머리 위치를 맞추는 데에만 기기 안에서 쓰이며, 특정 개인을 알아보는(식별하는) 용도로 쓰지 않습니다.</li>
   <li>저장된 사진과 분석 결과는 앱의 「새로 시작」·「저장된 사진 지우기」 또는 앱 삭제로 언제든 지울 수 있습니다.</li>
 </ul>
 
 <h2>3. 앱이 인터넷으로 주고받는 정보</h2>
-<p>앱의 일부 기능은 화면을 보여 주기 위해 아래 서버에서 내용을 받아 옵니다. 이때 이용자의 사진이나 3D 모델은 보내지 않습니다. 다만 인터넷 통신의 특성상 접속 기기의 IP 주소와 브라우저(웹뷰) 정보가 해당 서버에 전달될 수 있습니다.</p>
+<p>앱의 일부 기능은 화면을 보여 주기 위해 아래 서버에서 내용을 받아 옵니다. 이때 이용자의 사진이나 3D 모델은 보내지 않습니다(동의한 경우의 입어 본 결과는 <a href="#ai-agents">3-2</a>). 다만 인터넷 통신의 특성상 접속 기기의 IP 주소와 브라우저(웹뷰) 정보가 해당 서버에 전달될 수 있습니다.</p>
 <table>
   <tr><th>기능</th><th>받아 오는 곳</th><th>보내는 정보</th></tr>
   <tr><td>옷 입어 보기(의상 목록·3D 옷)</td><td>회사가 운영하는 의상 서버(Cloudflare Workers)</td><td>앱 언어, 선택한 성별(옷 맞춤용) · 사진 없음</td></tr>
@@ -57,8 +57,25 @@
   <li><b>철회:</b> 기기의 [설정 &gt; Today's Stylepeek &gt; 위치]에서 언제든 끌 수 있습니다.</li>
 </ul>
 
+<h3 id="ai-agents">3-2. AI 에이전트 연동 (손님용 앱)</h3>
+<p>Claude 등 AI 에이전트는 회사가 운영하는 연동 서버(MCP, <code>tryon-marketplace-web.choisunfriend.workers.dev/api/agent/mcp</code>)에서 상품·헤어스타일을 찾고, 고른 항목으로 "입어 보기" 링크를 만들 수 있습니다.</p>
+<ul>
+  <li><b>받는 정보:</b> 에이전트가 보낸 검색어, 성별·위치 조건(가까운 미용실 찾기를 요청한 경우의 위도·경도), 고른 상품·스타일 번호, 에이전트가 붙인 참조값. 이름·연락처 같은 개인정보는 받지 않으며, 참조값에 개인정보를 넣지 않도록 안내합니다.</li>
+  <li><b>보내는 정보:</b> 앱에서 이미 공개된 상품·스타일의 이름, 이미지, 가격, 미용실 이름·주소, 앱을 여는 링크. 에이전트가 검색하거나 링크를 만들 때 사진·3D 모델·회원 정보는 보내지 않습니다.</li>
+  <li><b>보관:</b> 입어 보기 작업(고른 번호와 참조값)은 7일 뒤 지웁니다. 검색어와 위치 조건은 저장하지 않습니다. 남용을 막기 위해 접속 IP 주소로 호출 횟수를 셉니다(저장하지 않음).</li>
+  <li><b>사진과 3D:</b> 링크로 앱을 열면 3D는 지금처럼 이용자의 기기 안에서만 만들어집니다.</li>
+  <li><b>에이전트와의 대화:</b> 이용자와 AI 에이전트 사이의 대화는 그 에이전트를 운영하는 회사의 개인정보처리방침을 따르며, 회사는 대화 내용을 받지 않습니다.</li>
+  <li><b>입어 본 결과 보내기(선택 · 매번 동의):</b> 이용자가 직접 실행한 AI 에이전트의 링크로 앱을 연 경우, 에이전트가 결과를 요청하면 앱이 보내기 전에 매번 묻습니다. <b>「보내기」를 누른 경우에만</b> 아래와 같이 보냅니다.
+    <ul>
+      <li>보내는 것: 고른 스타일을 입힌 3D 미리보기 이미지 1장과, AR 글래스 등 화면으로 받는 경우 짧은 회전 영상. 이용자의 얼굴이 입혀진 3D 두상이 보일 수 있습니다. 촬영한 원본 사진과 3D 모델 파일은 보내지 않습니다.</li>
+      <li>받는 곳과 목적: 이용자가 실행한 AI 에이전트(회사에 등록된 받는 주소). 이용자의 대화창이나 AR 글래스 등 이용자의 기기에 결과를 보여 주기 위해서입니다.</li>
+      <li>보관: 회사 서버는 전달만 하고 이미지와 영상을 저장하지 않습니다. 전달 성공·실패 여부만 입어 보기 작업에 적으며, 위와 같이 7일 뒤 지웁니다. 에이전트가 받은 뒤의 처리는 그 에이전트를 운영하는 회사의 방침을 따릅니다.</li>
+      <li>「보내지 않기」를 누르면 아무것도 보내지 않으며, 앱은 그대로 쓸 수 있습니다.</li>
+    </ul></li>
+</ul>
+
 <h2>4. 개인정보의 제3자 제공·위탁</h2>
-<p><b>제3자 제공</b> — 이용자가 동의한 경우에만, 예약한 미용실에 예약 정보(이름, 휴대전화번호, 예약 일시, 선택한 스타일, 요청사항)를 예약 확인·시술 준비·변경 연락 목적으로 제공합니다. 그 밖에는 법령에 따른 경우를 제외하고 제공하지 않으며, 개인정보를 판매하지 않습니다.</p>
+<p><b>제3자 제공</b> — 이용자가 동의한 경우에만, 예약한 미용실에 예약 정보(이름, 휴대전화번호, 예약 일시, 선택한 스타일, 요청사항)를 예약 확인·시술 준비·변경 연락 목적으로 제공합니다. 또 이용자가 「보내기」에 동의한 경우에만 입어 본 결과를 AI 에이전트에게 제공합니다(3-2). 그 밖에는 법령에 따른 경우를 제외하고 제공하지 않으며, 개인정보를 판매하지 않습니다.</p>
 <p><b>처리 위탁 및 국외 이전</b></p>
 <table>
   <tr><th>받는 곳(국가)</th><th>맡기는 일</th></tr>
@@ -101,11 +118,12 @@
 
 <h2>9. 방침의 변경</h2>
 <p>이 방침이 바뀌면 시행 7일 전(중요한 변경은 30일 전)에 앱과 이 페이지에 알립니다. 결제 기능이 열리면 결제·주문 정보 항목을 먼저 추가해 알립니다.</p>
+<p><b>변경 내역</b> — 2026년 12월 17일 시행(2026년 12월 24일 게시): AI 에이전트 연동과, 이용자가 동의한 경우 입어 본 결과를 보내는 내용(3-2)을 추가하고 2·3·4번의 관련 문장을 맞췄습니다.</p>
 
 <hr>
 
 <h1>Today's Stylepeek · Stylepeek Partner Privacy Policy</h1>
-<div class="meta">Effective: December 1, 2026 · Operator: YL Company (sole proprietorship) · Contact: choisunfriend@gmail.com</div>
+<div class="meta">Effective: December 17, 2026 (previous version: December 1, 2026) · Operator: YL Company (sole proprietorship) · Contact: choisunfriend@gmail.com</div>
 
 <p>This policy applies to the <b>Today's Stylepeek</b> app for customers and the <b>Stylepeek Partner</b> app for salons and shops (together, "the apps").</p>
 
@@ -125,13 +143,13 @@
 <p>This section covers the customer app. For signature styles in the Partner app, see section 7.</p>
 <ul>
   <li>The app uses photos you take with the camera or choose from your device to build a 3D model of your head and hair.</li>
-  <li><b>Photos and everything derived from them (face and hair shape, 3D model) are processed and stored only on your device. They are never sent to our servers or to any third party.</b></li>
+  <li><b>Photos and everything derived from them (face and hair shape, 3D model) are processed and stored only on your device. They are not sent to our servers or to any third party.</b> The only exception is the preview image and clip you agree to send to an AI agent, described in <a href="#ai-agents-en">3-2</a>.</li>
   <li>Face detection runs on your device only to position the hair. It is not used to identify you.</li>
   <li>You can delete saved photos and results at any time with “Start over”, “Delete saved photos”, or by uninstalling the app.</li>
 </ul>
 
 <h2>3. Data exchanged over the internet</h2>
-<p>Some features load content from the servers below. Your photos and 3D model are never sent. As with any internet connection, your device's IP address and web view information may reach these servers.</p>
+<p>Some features load content from the servers below. Your photos and 3D model are not sent (for try-on results you agree to send, see <a href="#ai-agents-en">3-2</a>). As with any internet connection, your device's IP address and web view information may reach these servers.</p>
 <table>
   <tr><th>Feature</th><th>Server</th><th>What is sent</th></tr>
   <tr><td>Try on clothes (catalog, 3D garments)</td><td>Our garment server (Cloudflare Workers)</td><td>App language, selected body type (for fitting) · no photos</td></tr>
@@ -149,8 +167,25 @@
   <li><b>Withdraw:</b> Turn it off anytime in your device settings (iPhone: [Settings &gt; Today's Stylepeek &gt; Location]).</li>
 </ul>
 
+<h3 id="ai-agents-en">3-2. AI agent integration (customer app)</h3>
+<p>AI agents such as Claude can use our integration server (MCP, <code>tryon-marketplace-web.choisunfriend.workers.dev/api/agent/mcp</code>) to find products and hairstyles and create a "try it on" link from the picks.</p>
+<ul>
+  <li><b>What we receive:</b> the agent's search words, gender and location filters (latitude/longitude, only when it asks for nearby salons), the picked product and style IDs, and a reference value the agent may attach. We do not receive names or contact details, and we ask agents not to put personal data in the reference value.</li>
+  <li><b>What we return:</b> names, images and prices of products and styles already public in the app, salon names and addresses, and a link that opens the app. No photos, 3D models or account data are sent when an agent searches or creates a link.</li>
+  <li><b>Retention:</b> try-on jobs (picked IDs and reference value) are deleted after 7 days. Search words and location filters are not stored. We count requests by IP address to prevent abuse (not stored).</li>
+  <li><b>Photos and 3D:</b> when the link opens the app, 3D is built only on your device, as always.</li>
+  <li><b>Your conversation with the agent:</b> governed by the privacy policy of the company running that agent. We do not receive the conversation.</li>
+  <li><b>Sending your try-on result (optional, asked every time):</b> if you open the app from a link made by an AI agent you are using, and the agent asks for the result, the app asks you first, every time. <b>Only if you tap "Send"</b>:
+    <ul>
+      <li>What is sent: one 3D preview image with the chosen style and, when it will be shown on a display such as AR glasses, a short rotating clip. They may show a 3D head with your face on it. Your original photos and the 3D model file are not sent.</li>
+      <li>To whom and why: the AI agent you are using, at a receiving address registered with us, so the result can be shown to you in your chat or on your own device such as AR glasses.</li>
+      <li>Retention: our server only passes the image and clip along and does not store them. We record only whether delivery succeeded, in the try-on job deleted after 7 days as above. Once received, the agent operator's privacy policy applies.</li>
+      <li>If you choose not to send, nothing is sent and you can keep using the app.</li>
+    </ul></li>
+</ul>
+
 <h2>4. Sharing and processors</h2>
-<p><b>Sharing</b> — Only with your consent, we share your booking details (name, phone, date/time, style, notes) with the salon you book, so it can confirm, prepare and contact you. We do not otherwise share your data except as required by law, and we never sell it.</p>
+<p><b>Sharing</b> — Only with your consent, we share your booking details (name, phone, date/time, style, notes) with the salon you book, so it can confirm, prepare and contact you. Also only with your consent, we pass your try-on result to the AI agent you are using (3-2). We do not otherwise share your data except as required by law, and we never sell it.</p>
 <p><b>Processors and international transfer</b></p>
 <table>
   <tr><th>Recipient (country)</th><th>Task</th></tr>
@@ -193,5 +228,6 @@
 
 <h2>9. Changes</h2>
 <p>We will announce changes in the app and on this page 7 days before they take effect (30 days for material changes). Before payments launch, we will add payment and order data to this policy.</p>
+<p><b>Change history</b> — Effective December 17, 2026 (posted December 24, 2026): added AI agent integration and sending try-on results with your consent (3-2), and updated the related sentences in sections 2, 3 and 4.</p>
 </body>
 </html>
