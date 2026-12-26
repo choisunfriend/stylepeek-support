@@ -12,13 +12,6 @@
   var C = window.Capacitor;
   if (!C || !C.isNativePlatform || !C.isNativePlatform()) return;
   var P = C.Plugins || {};
-  // (2026-12-26) 아이패드·아이폰: 맨 위 제목이 시계(상태 표시줄)와 겹침 → 안전 영역 값을 쓰게 함(styles.css 의 safe-area-inset-top)
-  try {
-    if (C.getPlatform && C.getPlatform() === 'ios') {
-      var vp = document.querySelector('meta[name="viewport"]');
-      if (vp && vp.content.indexOf('viewport-fit') < 0) vp.content += ', viewport-fit=cover';
-    }
-  } catch (e) {}
   var MK = 'https://tryon-marketplace-web.choisunfriend.workers.dev';
   var KEY = 'gyeol_customer_token';
   var TOKEN_RE = /^gy_[0-9a-f]{64}$/;
@@ -137,18 +130,6 @@
     var p = pending; pending = null; clearTimeout(p.timer);
     reply(p.src, { type: 'gyeol-login-error', error: err });
   }
-  // (2026-12-26) 아이패드 로그인 — 작은 창(popover)은 비어 뜨거나, 바깥을 눌러 닫으면 플러그인이 "아직 열려 있음"으로 기억해
-  //   다음부터 창이 안 열리고 바로 "로그인 실패"가 됐음 → 항상 전체 화면으로 열고, 거절되면 남은 창을 정리한 뒤 한 번 더 엶
-  function openLogin(url) {
-    var open = function () { return P.Browser.open({ url: url, presentationStyle: 'fullscreen' }); };
-    return open().catch(function () {
-      return new Promise(function (ok) {
-        var done = false, go = function () { if (!done) { done = true; ok(); } };
-        setTimeout(go, 1500);
-        try { Promise.resolve(P.Browser.close()).then(go, go); } catch (e) { go(); }
-      }).then(open);
-    });
-  }
   function loginWeb(src, provider, mode) {
     if (!P.Browser || !P.App) return reply(src, { type: 'gyeol-login-error', error: 'unsupported' });
     if (pending) failWeb('cancelled');
@@ -157,7 +138,12 @@
     crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)).then(function (h) {
       // 10분 안에 안 돌아오면 포기
       pending = { src: src, verifier: verifier, mode: mode, timer: setTimeout(function () { failWeb('cancelled'); }, 600000) };
-      return openLogin(MK + '/api/customer/oauth/' + provider + '/start?chal=' + b64u(h) + '&lang=' + lang());
+      // (2026-12-26) 아이패드에서 popover 는 빈 작은 창으로 떠 로그인이 안 됨 → 전체 화면(scripts/patch-browser.mjs 와 짝)
+      var opt = { url: MK + '/api/customer/oauth/' + provider + '/start?chal=' + b64u(h) + '&lang=' + lang(), presentationStyle: 'fullscreen' };
+      // 앞서 연 창이 정리되지 않고 남아 있으면 open 이 거절됨 → 닫고 한 번만 다시 엶
+      return P.Browser.open(opt).catch(function () {
+        return Promise.resolve(P.Browser.close()).catch(function () {}).then(function () { return P.Browser.open(opt); });
+      });
     }).catch(function () { failWeb('unsupported'); });
   }
   function onAppUrl(ev) {
