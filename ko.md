@@ -23,17 +23,17 @@ lang: ko
 |---|---|---|
 | **Today's Stylepeek** (손님용) | App Store *(출시 준비 중)* | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek.apk) |
 | **Stylepeek 2** (손님용 · 테스트판, 안내받은 분만) | — | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
-| **Stylepeek Partner** (미용실·옷가게용) | [App Store](https://apps.apple.com/kr/app/todays-stylepeek-for-partner/id6842325907) | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
+| **Stylepeek Partner** (미용실·옷가게용) | [App Store](https://apps.apple.com/kr/app/todays-stylepeek-for-partner/id6842325907) | [Play 스토어](https://play.google.com/store/apps/details?id=com.ylcompany.stylepeek.partner&hl=ko) |
 
 **최신 안드로이드 빌드: v1.2.1 · 2026년 12월 8일** — 아래 링크는 항상 가장 최근 파일을 받습니다.
 
 #### 안드로이드 APK 안내
 
-안드로이드 앱은 아직 Play 스토어에 출시되지 않아, APK 파일을 직접 받아 설치합니다.
+손님용 안드로이드 앱은 아직 Play 스토어에 출시되지 않아, APK 파일을 직접 받아 설치합니다. **Stylepeek Partner**는 Play 스토어에서 받으세요.
 
 받을 때 "**신뢰할 수 없는 파일**" 또는 "**유해할 수 있는 파일**"이라는 경고가 나올 수 있습니다. Play 스토어 밖에서 설치하는 앱에는 늘 나오는 안내이니, 그대로 받아 설치하시면 됩니다.
 
-테스터가 충분히 모이면 **Play 스토어에 정식 출시**할 예정입니다. 출시 후에는 Play 스토어에서 설치하고 업데이트할 수 있습니다.
+테스터가 충분히 모이면 손님용 앱도 **Play 스토어에 정식 출시**할 예정입니다. 출시 후에는 Play 스토어에서 설치하고 업데이트할 수 있습니다.
 
 #### APK 설치 방법
 

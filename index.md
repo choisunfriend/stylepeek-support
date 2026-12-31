@@ -23,17 +23,17 @@ Thank you for using **Today's Stylepeek**.
 |---|---|---|
 | **Today's Stylepeek** (customers) | App Store *(coming soon)* | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek.apk) |
 | **Stylepeek 2** (customers · test build — invited testers only) | — | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
-| **Stylepeek Partner** (salons & shops) | [App Store](https://apps.apple.com/app/id6842325907) | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-partner.apk) |
+| **Stylepeek Partner** (salons & shops) | [App Store](https://apps.apple.com/app/id6842325907) | [Google Play](https://play.google.com/store/apps/details?id=com.ylcompany.stylepeek.partner) |
 
 **Latest Android build: v1.2.1 · 8 December 2026** — these links always give the newest file.
 
 #### About the Android APK
 
-The Android apps are not on Google Play yet, so you install the APK file directly.
+The customer Android app is not on Google Play yet, so you install the APK file directly. **Stylepeek Partner** is available on Google Play.
 
 Your phone may warn that the file is **untrusted** or **could be harmful**. This is normal for apps installed outside Google Play, and it is safe to continue.
 
-Once enough testers have joined, we will **release the apps on Google Play**. After that, you can install and update them from the Play Store.
+Once enough testers have joined, we will **release the customer app on Google Play**. After that, you can install and update it from the Play Store.
 
 #### How to install the APK
 
