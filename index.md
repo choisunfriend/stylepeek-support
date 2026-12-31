@@ -21,11 +21,10 @@ Thank you for using **Today's Stylepeek**.
 
 | | iPhone | Android |
 |---|---|---|
-| **Today's Stylepeek** (customers) | App Store *(coming soon)* | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek.apk) |
-| **Stylepeek 2** (customers · test build — invited testers only) | — | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
+| **Today's Stylepeek** (customers) | App Store *(coming soon)* | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
 | **Stylepeek Partner** (salons & shops) | [App Store](https://apps.apple.com/app/id6842325907) | [Google Play](https://play.google.com/store/apps/details?id=com.ylcompany.stylepeek.partner) |
 
-**Latest Android build: v1.2.1 · 8 December 2026** — these links always give the newest file.
+**Latest Android build: 31 December 2026** — these links always give the newest file.
 
 #### About the Android APK
 
