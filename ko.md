@@ -21,40 +21,8 @@ lang: ko
 
 | | 아이폰 | 안드로이드 |
 |---|---|---|
-| **Today's Stylepeek** (손님용) | App Store *(출시 준비 중)* | [APK 다운로드](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
+| **Today's Stylepeek** (손님용) | App Store *(출시 준비 중)* | [Play 스토어](https://play.google.com/store/apps/details?id=com.ylcompany.stylepeek&hl=ko) |
 | **Stylepeek Partner** (미용실·옷가게용) | [App Store](https://apps.apple.com/kr/app/todays-stylepeek-for-partner/id6842325907) | [Play 스토어](https://play.google.com/store/apps/details?id=com.ylcompany.stylepeek.partner&hl=ko) |
-
-**최신 안드로이드 빌드: 2026년 12월 31일** — 아래 링크는 항상 가장 최근 파일을 받습니다.
-
-#### 안드로이드 APK 안내
-
-손님용 안드로이드 앱은 아직 Play 스토어에 출시되지 않아, APK 파일을 직접 받아 설치합니다. **Stylepeek Partner**는 Play 스토어에서 받으세요.
-
-받을 때 "**신뢰할 수 없는 파일**" 또는 "**유해할 수 있는 파일**"이라는 경고가 나올 수 있습니다. Play 스토어 밖에서 설치하는 앱에는 늘 나오는 안내이니, 그대로 받아 설치하시면 됩니다.
-
-테스터가 충분히 모이면 손님용 앱도 **Play 스토어에 정식 출시**할 예정입니다. 출시 후에는 Play 스토어에서 설치하고 업데이트할 수 있습니다.
-
-#### APK 설치 방법
-
-1. 안드로이드 폰의 **Chrome**에서 이 페이지를 열고 **APK 다운로드**를 누릅니다.
-2. *"유해할 수 있는 파일"* 경고가 나오면 **무시하고 다운로드**를 누릅니다.
-3. 받은 파일을 엽니다. 출처를 알 수 없는 앱 안내가 나오면 **설정**에서 **이 출처 허용**을 켭니다.
-4. **설치**를 누릅니다. Play 프로텍트 경고가 나오면 **세부정보 더보기 → 무시하고 설치**를 누릅니다.
-
-새 버전은 이 페이지에서 다시 받아 덮어 설치하면 됩니다.
-
-</details>
-
-<details markdown="1">
-<summary><strong>"패키지가 잘못되었습니다" 하며 설치가 안 될 때</strong></summary>
-
-이미 같은 이름의 앱이 설치돼 있거나, 이전에 받은 파일이 일부만 내려받아졌을 때 나옵니다.
-
-1. 홈 화면에서 기존 **Stylepeek** 앱을 찾아 길게 눌러 **삭제**합니다.
-2. 이 페이지에서 APK를 **다시 받습니다** (파일이 끝까지 받아졌는지 확인).
-3. 다시 설치합니다.
-
-그래도 안 되면 휴대폰 기종과 함께 [choisunfriend@gmail.com](mailto:choisunfriend@gmail.com)으로 알려 주세요.
 
 </details>
 

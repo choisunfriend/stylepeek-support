@@ -21,40 +21,8 @@ Thank you for using **Today's Stylepeek**.
 
 | | iPhone | Android |
 |---|---|---|
-| **Today's Stylepeek** (customers) | App Store *(coming soon)* | [Download APK](https://github.com/choisunfriend/stylepeek-support/releases/latest/download/stylepeek-app2.apk) |
+| **Today's Stylepeek** (customers) | App Store *(coming soon)* | [Google Play](https://play.google.com/store/apps/details?id=com.ylcompany.stylepeek) |
 | **Stylepeek Partner** (salons & shops) | [App Store](https://apps.apple.com/app/id6842325907) | [Google Play](https://play.google.com/store/apps/details?id=com.ylcompany.stylepeek.partner) |
-
-**Latest Android build: 31 December 2026** — these links always give the newest file.
-
-#### About the Android APK
-
-The customer Android app is not on Google Play yet, so you install the APK file directly. **Stylepeek Partner** is available on Google Play.
-
-Your phone may warn that the file is **untrusted** or **could be harmful**. This is normal for apps installed outside Google Play, and it is safe to continue.
-
-Once enough testers have joined, we will **release the customer app on Google Play**. After that, you can install and update it from the Play Store.
-
-#### How to install the APK
-
-1. Open this page in **Chrome** on your Android phone and tap **Download APK**.
-2. If you see *"This type of file can harm your device"*, tap **Download anyway**.
-3. Open the downloaded file. If asked about unknown apps, go to **Settings** and turn on **Allow from this source**.
-4. Tap **Install**. If Play Protect shows a warning, tap **More details → Install anyway**.
-
-To update, download the latest APK from this page and install it over the old one.
-
-</details>
-
-<details markdown="1">
-<summary><strong>"The package appears to be invalid" when installing</strong></summary>
-
-This happens when an app with the same name is already installed, or when the download did not finish.
-
-1. On your home screen, long-press the existing **Stylepeek** app and **uninstall** it.
-2. **Download the APK again** from this page and check that it finished downloading.
-3. Install it again.
-
-If it still fails, email us at [choisunfriend@gmail.com](mailto:choisunfriend@gmail.com) with your phone model.
 
 </details>
 
